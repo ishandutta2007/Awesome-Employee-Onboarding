@@ -1,12 +1,28 @@
-# Awesome-Employee-Onboarding
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Employee Onboarding Banner" width="100%" />
+</p>
 
-Top Employee Onboarding Platforms (SaaS & Open-Source) 🌟 Star if you like it! 🌟
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Employee-Onboarding/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Employee-Onboarding?style=flat-square" alt="GitHub stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Employee-Onboarding/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
-A curated list of top employee onboarding software—covering both **SaaS/Hosted Platforms** (with specific starting pricing, free tier/trial limits, and company size sorted descending) and **Open-Source** alternatives.
+# 🚀 Awesome Employee Onboarding
+
+A curated, SEO-friendly directory of the **best employee onboarding software, HRIS platforms, preboarding tools, and open-source HR management systems (HRMS)**. Whether you are looking for enterprise-grade **SaaS employee onboarding platforms** with automated compliance and I-9/E-Verify workflows, or **self-hosted open-source HR software** you can customize and deploy on-premises, this list helps HR, People Ops, and Engineering teams compare pricing, free tier/trial limits, and market scale. 🌟
 
 ---
 
-## SaaS / Hosted Platforms
+## 📊 Sector Overview & Market Dynamics
+
+The global dedicated **employee onboarding software market** is estimated at **$1.89B–$2.53B in 2026** (within a broader **$17B+ HCM/talent management** ecosystem). The sector is **moderately fragmented (hybrid)**: while the large-enterprise tier is concentrated among major HCM suites (e.g., Workday, SAP, Rippling), the SMB and mid-market segments remain highly fragmented with specialized point-solutions for preboarding, compliance, and IT provisioning.
+
+---
+
+## ☁️ SaaS / Hosted Platforms
 
 *Sorted descending by company size (valuation / annual revenue).*
 
@@ -25,14 +41,31 @@ A curated list of top employee onboarding software—covering both **SaaS/Hosted
 
 ---
 
-## Open-Source Platforms
+## 🛠️ Open-Source Platforms
 
-Self-hosted and open-source HR & employee onboarding alternatives:
+*Self-hosted and open-source HR, IT asset, and employee onboarding alternatives — sorted descending by GitHub stars.*
 
 | Platform | Description | License | Repository |
 | :--- | :--- | :--- | :--- |
-| **[Frappe HR](https://frappehr.com/)** | Modern, open-source HR and payroll software with built-in employee onboarding checklists, asset allocation, and training. | GPL-3.0 | [frappe/hrms](https://github.com/frappe/hrms) |
-| **[OrangeHRM](https://www.orangehrm.com/)** | Comprehensive open-source HRIS offering employee management, onboarding workflows, leave, and time tracking. | GPL-2.0 | [orangehrm/orangehrm](https://github.com/orangehrm/orangehrm) |
-| **[Horilla](https://www.horilla.com/)** | Open-source HRMS built with Django featuring recruitment, onboarding stages, document management, and attendance. | LGPL-3.0 | [horilla-opensource/horilla](https://github.com/horilla-opensource/horilla) |
-| **[Odoo HR](https://www.odoo.com/app/employees)** | Modular open-source ERP/HR suite with employee directory, contract management, and onboarding/offboarding plans. | LGPL-3.0 | [odoo/odoo](https://github.com/odoo/odoo) |
-| **[IceHrm](https://icehrm.com/)** | Open-source HR management system for small and medium-sized companies with employee onboarding and document tracking. | GPL-3.0 | [gamonoid/icehrm](https://github.com/gamonoid/icehrm) |
+| **[Odoo HR](https://www.odoo.com/app/employees)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers) | Modular open-source ERP/HR suite with employee directory, contract management, and onboarding/offboarding plans. | LGPL-3.0 | [odoo/odoo](https://github.com/odoo/odoo) |
+| **[Snipe-IT](https://snipeitapp.com/)** [![GitHub stars](https://img.shields.io/github/stars/snipe/snipe-it?style=social&color=white)](https://github.com/snipe/snipe-it/stargazers) | Open-source IT asset management system widely used for new-hire hardware/license onboarding and offboarding. | AGPL-3.0 | [snipe/snipe-it](https://github.com/snipe/snipe-it) |
+| **[Frappe HR](https://frappehr.com/)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers) | Modern, open-source HR and payroll software with built-in employee onboarding checklists, asset allocation, and training. | GPL-3.0 | [frappe/hrms](https://github.com/frappe/hrms) |
+| **[erxes](https://erxes.io/)** [![GitHub stars](https://img.shields.io/github/stars/erxes/erxes?style=social&color=white)](https://github.com/erxes/erxes/stargazers) | Open-source experience operating system (XOS) with internal team onboarding, knowledge base, and HR workflows. | MIT | [erxes/erxes](https://github.com/erxes/erxes) |
+| **[Horilla](https://www.horilla.com/)** [![GitHub stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers) | Open-source HRMS built with Django featuring recruitment, onboarding stages, document management, and attendance. | LGPL-3.0 | [horilla-opensource/horilla](https://github.com/horilla-opensource/horilla) |
+| **[OrangeHRM](https://www.orangehrm.com/)** [![GitHub stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers) | Comprehensive open-source HRIS offering employee management, onboarding workflows, leave, and time tracking. | GPL-2.0 | [orangehrm/orangehrm](https://github.com/orangehrm/orangehrm) |
+| **[IceHrm](https://icehrm.com/)** [![GitHub stars](https://img.shields.io/github/stars/gamonoid/icehrm?style=social&color=white)](https://github.com/gamonoid/icehrm/stargazers) | Open-source HR management system for small and medium-sized companies with employee onboarding and document tracking. | GPL-3.0 | [gamonoid/icehrm](https://github.com/gamonoid/icehrm) |
+
+---
+
+## ⭐ Star History
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Employee-Onboarding&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Employee-Onboarding&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for visiting **Awesome Employee Onboarding**! 🙏 If you found this list helpful:
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** it and submit a Pull Request to add more open-source onboarding tools
+- 📢 **Share** it with your HR, People Ops, and Engineering communities
+- ☕ **Buy me a coffee** via the [GitHub Sponsor Dashboard](https://github.com/sponsors/ishandutta2007)
